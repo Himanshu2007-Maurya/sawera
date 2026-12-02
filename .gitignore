@@ -1,0 +1,50 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Code editors
+.vscode/
+.idea/
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# ML experiments
+mlruns/
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.joblib
+
+# Datasets - do not commit without approval
+datasets/
+data/raw/
+data/external/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
