@@ -1,0 +1,37 @@
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.sawera-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.sawera-table th,
+.sawera-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--color-border);
+  white-space: nowrap;
+}
+
+.sawera-table th {
+  background-color: var(--color-light-green);
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.sawera-table tbody tr:hover {
+  background-color: var(--color-background);
+}
+
+.table-empty {
+  text-align: center;
+  color: var(--color-muted);
+  padding: 24px !important;
+}
