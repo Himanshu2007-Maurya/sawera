@@ -2,6 +2,7 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 
 import Home from './pages/Home'
+import ComponentsPreview from './pages/ComponentsPreview'
 import Farmer from './pages/Farmer'
 import Contractor from './pages/Contractor'
 import Buyer from './pages/Buyer'
@@ -14,9 +15,14 @@ function App() {
   return (
     <BrowserRouter>
       <Routes>
-
         {/* Home Page */}
         <Route path="/" element={<Home />} />
+
+        {/* Components Testing Page */}
+        <Route
+          path="/components-preview"
+          element={<ComponentsPreview />}
+        />
 
         {/* Common Layout for All Portals */}
         <Route element={<PortalLayout />}>
@@ -26,7 +32,6 @@ function App() {
           <Route path="/fire-department" element={<FireDepartment />} />
           <Route path="/admin" element={<Admin />} />
         </Route>
-
       </Routes>
     </BrowserRouter>
   )
