@@ -5,6 +5,7 @@ import Register from './pages/Register'
 import Home from './pages/Home'
 import ComponentsPreview from './pages/ComponentsPreview'
 import Farmer from './pages/Farmer'
+import CropResidue from './pages/CropResidue'
 import Contractor from './pages/Contractor'
 import Buyer from './pages/Buyer'
 import FireDepartment from './pages/FireDepartment'
@@ -30,6 +31,10 @@ function App() {
         {/* Common Layout for All Portals */}
         <Route element={<PortalLayout />}>
           <Route path="/farmer" element={<Farmer />} />
+          <Route
+            path="/farmer/crop-residue"
+            element={<CropResidue />}
+          />
           <Route path="/contractor" element={<Contractor />} />
           <Route path="/buyer" element={<Buyer />} />
           <Route path="/fire-department" element={<FireDepartment />} />

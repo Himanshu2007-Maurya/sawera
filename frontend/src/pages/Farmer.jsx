@@ -18,9 +18,7 @@ function Farmer() {
             🏠 Dashboard
           </Link>
 
-          <Link to="/farmer">
-            🌱 My Crop Residue
-          </Link>
+          <Link to="/farmer/crop-residue">🌱 My Crop Residue</Link>
 
           <Link to="/farmer">
             🚜 Find Contractors
