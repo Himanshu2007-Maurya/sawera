@@ -1,0 +1,150 @@
+
+/* Farmer Profile Page */
+
+.farmer-profile-page {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f5f8f5;
+}
+
+.profile-header {
+  margin-bottom: 28px;
+}
+
+.profile-header h1 {
+  color: #174d32;
+  font-size: 27px;
+}
+
+.profile-header p {
+  color: #68756c;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* Profile Card */
+
+.profile-card {
+  background: white;
+  padding: 30px;
+  border: 1px solid #dce5dd;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  max-width: 1000px;
+}
+
+.profile-card-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding-bottom: 25px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #e5ebe6;
+}
+
+.profile-avatar {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eaf4ec;
+  border-radius: 50%;
+  font-size: 32px;
+}
+
+.profile-card-header h2 {
+  color: #174d32;
+  font-size: 21px;
+}
+
+.profile-card-header p {
+  color: #68756c;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+/* Form Sections */
+
+.profile-card form h3 {
+  color: #174d32;
+  font-size: 17px;
+  margin: 25px 0 18px;
+}
+
+.profile-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.profile-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.profile-form-group label {
+  color: #26332b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.profile-form-group input,
+.profile-form-group select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #dce5dd;
+  border-radius: 8px;
+  background: white;
+  color: #26332b;
+  outline: none;
+}
+
+.profile-form-group input:focus,
+.profile-form-group select:focus {
+  border-color: #2e7d4f;
+  box-shadow: 0 0 0 3px rgba(46, 125, 79, 0.1);
+}
+
+/* Save Button */
+
+.profile-save-btn {
+  margin-top: 30px;
+  padding: 12px 28px;
+  background: #174d32;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.profile-save-btn:hover {
+  background: #2e7d4f;
+}
+
+/* Responsive Design */
+
+@media (max-width: 650px) {
+  .farmer-profile-page {
+    padding: 18px;
+  }
+
+  .profile-header h1 {
+    font-size: 23px;
+  }
+
+  .profile-card {
+    padding: 20px;
+  }
+
+  .profile-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-save-btn {
+    width: 100%;
+  }
+}
