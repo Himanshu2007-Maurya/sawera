@@ -28,9 +28,9 @@ function Farmer() {
             📋 My Requests
           </Link>
 
-          <Link to="/farmer">
-            👤 My Profile
-          </Link>
+         <Link to="/farmer/profile">
+  My Profile
+</Link>
         </nav>
 
         <Link to="/" className="sidebar-home">
