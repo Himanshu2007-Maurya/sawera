@@ -221,3 +221,132 @@
     grid-template-columns: 1fr;
   }
 }
+/* Dashboard Statistics Numbers */
+
+.farmer-stat-number {
+  display: block;
+  color: #174d32;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 12px 0 8px;
+}
+/* Recent Crop Residue Section */
+
+.recent-residue-section {
+  margin-top: 35px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid #dce5dd;
+}
+
+.recent-residue-section h2 {
+  color: #174d32;
+  font-size: 21px;
+  margin-bottom: 20px;
+}
+
+.recent-residue-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.recent-residue-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 18px;
+  background: #f7f9f6;
+  border: 1px solid #e5ebe6;
+  border-radius: 10px;
+}
+
+.recent-residue-card h3 {
+  color: #174d32;
+  font-size: 17px;
+}
+
+.recent-residue-card p {
+  color: #68756c;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.recent-residue-card strong {
+  color: #2e7d4f;
+  font-size: 15px;
+}
+
+@media (max-width: 600px) {
+  .recent-residue-section {
+    padding: 18px;
+  }
+
+  .recent-residue-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+/* Farmer Quick Actions */
+
+.farmer-quick-actions {
+  margin-top: 35px;
+}
+
+.farmer-quick-actions h2 {
+  color: #174d32;
+  font-size: 21px;
+  margin-bottom: 20px;
+}
+
+.quick-action-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.quick-action-card {
+  display: block;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #dce5dd;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.quick-action-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+  border-color: #2e7d4f;
+}
+
+.quick-action-card span {
+  font-size: 30px;
+}
+
+.quick-action-card h3 {
+  color: #174d32;
+  font-size: 17px;
+  margin-top: 12px;
+}
+
+.quick-action-card p {
+  color: #68756c;
+  font-size: 13px;
+  margin-top: 7px;
+}
+
+@media (max-width: 900px) {
+  .quick-action-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .quick-action-grid {
+    grid-template-columns: 1fr;
+  }
+}
