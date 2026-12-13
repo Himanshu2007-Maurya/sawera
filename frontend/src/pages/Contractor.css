@@ -1,0 +1,188 @@
+
+/* Find Contractors Page */
+
+.find-contractors-page {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f5f8f5;
+}
+
+.contractors-header {
+  margin-bottom: 28px;
+}
+
+.contractors-header h1 {
+  color: #174d32;
+  font-size: 28px;
+}
+
+.contractors-header p {
+  color: #68756c;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+/* Search and Filters */
+
+.contractor-search-section {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 16px;
+  padding: 22px;
+  background: #ffffff;
+  border: 1px solid #dce5dd;
+  border-radius: 12px;
+}
+
+.contractor-search-section input,
+.contractor-search-section select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #dce5dd;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #26332b;
+  outline: none;
+}
+
+.contractor-search-section input:focus,
+.contractor-search-section select:focus {
+  border-color: #2e7d4f;
+  box-shadow: 0 0 0 3px rgba(46, 125, 79, 0.1);
+}
+
+/* Contractor Listings */
+
+.contractor-listings {
+  margin-top: 35px;
+}
+
+.contractor-listings-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 12px;
+}
+
+.contractor-listings-header h2 {
+  color: #174d32;
+  font-size: 21px;
+}
+
+.contractor-listings-header p {
+  color: #68756c;
+  font-size: 14px;
+}
+
+/* Contractor Cards */
+
+.contractor-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.contractor-card {
+  background: #ffffff;
+  padding: 25px;
+  border: 1px solid #dce5dd;
+  border-radius: 14px;
+  transition: 0.2s ease;
+}
+
+.contractor-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+.contractor-card-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eaf4ec;
+  border-radius: 12px;
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+
+.contractor-card h3 {
+  color: #174d32;
+  font-size: 18px;
+  margin-bottom: 14px;
+}
+
+.contractor-card p {
+  color: #68756c;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.contractor-card h4 {
+  color: #2e7d4f;
+  font-size: 17px;
+  margin: 18px 0;
+}
+
+/* Contact Button */
+
+.contractor-contact-btn {
+  width: 100%;
+  padding: 11px;
+  background: #174d32;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.contractor-contact-btn:hover {
+  background: #2e7d4f;
+}
+
+/* No Results */
+
+.no-contractors {
+  grid-column: 1 / -1;
+  padding: 30px;
+  text-align: center;
+  color: #68756c;
+  background: #ffffff;
+  border-radius: 10px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+  .contractor-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contractor-search-section {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .find-contractors-page {
+    padding: 18px;
+  }
+
+  .contractors-header h1 {
+    font-size: 23px;
+  }
+
+  .contractor-search-section,
+  .contractor-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contractor-listings-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
