@@ -126,3 +126,64 @@
   color: var(--color-secondary) !important;
   font-size: 13px !important;
 }
+
+/* Day 10 - Authentication Mobile Improvements */
+
+.auth-page {
+  min-height: 100vh;
+  padding: 24px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 450px;
+  min-width: 0;
+}
+
+.auth-card input {
+  width: 100%;
+  min-width: 0;
+}
+
+.auth-card button[type="submit"] {
+  width: 100%;
+  min-height: 44px;
+}
+
+.password-wrapper {
+  width: 100%;
+  min-width: 0;
+}
+
+.password-wrapper input {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 600px) {
+  .auth-page {
+    padding: 20px 14px;
+    align-items: flex-start;
+  }
+
+  .auth-card {
+    padding: 24px 18px;
+    margin: 12px 0;
+  }
+
+  .auth-card h1 {
+    font-size: 24px;
+  }
+
+  .auth-card p {
+    font-size: 14px;
+  }
+
+  .password-toggle {
+    min-height: 44px;
+  }
+}
+
