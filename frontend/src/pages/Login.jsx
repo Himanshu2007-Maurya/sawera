@@ -22,14 +22,6 @@ function Login() {
 
     if (!password) {
       newErrors.password = 'Password is required'
-    } else {
-      const strongPassword =
-        /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&#])[A-Za-z\d@$!%*?&#]{8,}$/
-
-      if (!strongPassword.test(password)) {
-        newErrors.password =
-          'Use 8+ characters with uppercase, lowercase, number and special character'
-      }
     }
 
     setErrors(newErrors)
@@ -42,48 +34,65 @@ function Login() {
   return (
     <div className="auth-page">
       <div className="auth-card">
-
         <h1>Welcome Back!</h1>
         <p>Login to continue with SAWERA</p>
 
         <form onSubmit={handleSubmit} noValidate>
-
           <div className="form-group">
-            <label>Email Address</label>
+            <label htmlFor="login-email">Email Address</label>
             <input
+              id="login-email"
+              name="email"
               type="email"
               placeholder="Enter your email"
+              autoComplete="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
+              aria-invalid={Boolean(errors.email)}
+              aria-describedby={
+                errors.email ? 'login-email-error' : undefined
+              }
             />
 
             {errors.email && (
-              <small className="error-text">{errors.email}</small>
+              <small id="login-email-error" className="error-text" role="alert">
+                {errors.email}
+              </small>
             )}
           </div>
 
           <div className="form-group">
-            <label>Password</label>
+            <label htmlFor="login-password">Password</label>
 
             <div className="password-wrapper">
               <input
+                id="login-password"
+                name="password"
                 type={showPassword ? 'text' : 'password'}
                 placeholder="Enter your password"
+                autoComplete="current-password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
+                aria-invalid={Boolean(errors.password)}
+                aria-describedby={
+                  errors.password ? 'login-password-error' : undefined
+                }
               />
 
               <button
                 type="button"
                 className="password-toggle"
                 onClick={() => setShowPassword(!showPassword)}
+                aria-label={showPassword ? 'Hide password' : 'Show password'}
               >
                 {showPassword ? 'Hide' : 'Show'}
               </button>
             </div>
 
             {errors.password && (
-              <small className="error-text">{errors.password}</small>
+              <small id="login-password-error" className="error-text" role="alert">
+                {errors.password}
+              </small>
             )}
           </div>
 
@@ -91,14 +100,12 @@ function Login() {
         </form>
 
         <p className="auth-footer">
-          Don't have an account?{' '}
-          <Link to="/register">Register</Link>
+          Don't have an account? <Link to="/register">Register</Link>
         </p>
 
         <Link to="/" className="back-home">
           ← Back to Home
         </Link>
-
       </div>
     </div>
   )
