@@ -45,10 +45,7 @@ const [recentResidues, setRecentResidues] = useState([
 
           <Link to="/farmer/crop-residue">🌱 My Crop Residue</Link>
 
-          <Link to="/farmer">
-            🚜 Find Contractors
-          </Link>
-
+          <Link to="/contractor">Find Contractors</Link>
           <Link to="/farmer">
             📋 My Requests
           </Link>
@@ -179,7 +176,7 @@ const [recentResidues, setRecentResidues] = useState([
       <p>Manage your personal information</p>
     </Link>
 
-    <Link to="/farmer" className="quick-action-card">
+    <Link to="/contractor" className="quick-action-card">
       <span>🚜</span>
       <h3>Find Contractors</h3>
       <p>Explore contractor services</p>
