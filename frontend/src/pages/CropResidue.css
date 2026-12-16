@@ -1,0 +1,187 @@
+
+/* Crop Residue Management Page */
+
+.residue-page {
+  padding: 35px;
+  min-height: 100vh;
+  background: #f5f8f5;
+}
+
+.residue-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.residue-header h1 {
+  color: #174d32;
+  font-size: 27px;
+}
+
+.residue-header p {
+  color: #68756c;
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+/* Form Card */
+
+.residue-form-card {
+  background: white;
+  padding: 28px;
+  border-radius: 14px;
+  border: 1px solid #dce5dd;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  margin-bottom: 30px;
+}
+
+.residue-form-card h2 {
+  color: #174d32;
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+.residue-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.residue-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.residue-form-group label {
+  color: #26332b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.residue-form-group input,
+.residue-form-group select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #dce5dd;
+  border-radius: 8px;
+  background: white;
+  color: #26332b;
+  outline: none;
+}
+
+.residue-form-group input:focus,
+.residue-form-group select:focus {
+  border-color: #2e7d4f;
+  box-shadow: 0 0 0 3px rgba(46, 125, 79, 0.1);
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+/* Submit Button */
+
+.residue-submit-btn {
+  margin-top: 25px;
+  padding: 12px 24px;
+  background: #174d32;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.residue-submit-btn:hover {
+  background: #2e7d4f;
+}
+
+/* Residue Records */
+
+.residue-list-section h2 {
+  color: #174d32;
+  font-size: 21px;
+  margin-bottom: 18px;
+}
+
+.residue-empty {
+  background: white;
+  border: 1px dashed #b7cbbd;
+  border-radius: 12px;
+  padding: 45px 20px;
+  text-align: center;
+}
+
+.residue-empty span {
+  font-size: 38px;
+}
+
+.residue-empty h3 {
+  color: #174d32;
+  margin: 12px 0 6px;
+}
+
+.residue-empty p {
+  color: #68756c;
+  font-size: 14px;
+}
+
+.residue-table-wrapper {
+  overflow-x: auto;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #dce5dd;
+}
+
+.residue-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.residue-table th,
+.residue-table td {
+  padding: 16px;
+  border-bottom: 1px solid #e5ebe6;
+}
+
+.residue-table th {
+  background: #eaf4ec;
+  color: #174d32;
+  font-size: 14px;
+}
+
+.residue-table td {
+  color: #26332b;
+  font-size: 14px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 650px) {
+  .residue-page {
+    padding: 18px;
+  }
+
+  .residue-header h1 {
+    font-size: 22px;
+  }
+
+  .residue-form-card {
+    padding: 20px;
+  }
+
+  .residue-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .full-width {
+    grid-column: auto;
+  }
+
+  .residue-submit-btn {
+    width: 100%;
+  }
+}
