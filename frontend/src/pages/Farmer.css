@@ -350,3 +350,67 @@
     grid-template-columns: 1fr;
   }
 }
+/* Farmer Profile Summary */
+
+.farmer-profile-summary {
+  background: #ffffff;
+  padding: 25px;
+  margin-bottom: 30px;
+  border: 1px solid #dce5dd;
+  border-radius: 12px;
+}
+
+.profile-summary-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.profile-summary-heading h2 {
+  color: #174d32;
+  font-size: 21px;
+}
+
+.profile-summary-heading a {
+  color: #2e7d4f;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.profile-summary-details {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.profile-summary-details div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.profile-summary-details span {
+  color: #68756c;
+  font-size: 13px;
+}
+
+.profile-summary-details strong {
+  color: #174d32;
+  font-size: 15px;
+}
+
+@media (max-width: 700px) {
+  .profile-summary-details {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 400px) {
+  .profile-summary-details {
+    grid-template-columns: 1fr;
+  }
+}

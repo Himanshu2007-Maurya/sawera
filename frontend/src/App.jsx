@@ -13,6 +13,7 @@ import Admin from './pages/Admin'
 import FarmerProfile from './pages/FarmerProfile'
 
 import PortalLayout from './layouts/PortalLayout'
+import FarmerLands from './pages/FarmerLands'
 
 function App() {
   return (
@@ -36,6 +37,11 @@ function App() {
   path="/farmer/profile"
   element={<FarmerProfile />}
 />
+<Route
+  path="/farmer/lands"
+  element={<FarmerLands />}
+/>
+
           <Route
             path="/farmer/crop-residue"
             element={<CropResidue />}

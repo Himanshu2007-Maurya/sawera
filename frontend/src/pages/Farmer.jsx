@@ -28,6 +28,13 @@ const [recentResidues, setRecentResidues] = useState([
     location: 'Dadri',
   },
 ])
+const profileSummary = {
+  fullName: 'Demo Farmer',
+  village: 'Greater Noida',
+  district: 'Gautam Buddha Nagar',
+  farmSize: '2.5 Acres',
+  primaryCrop: 'Wheat',
+}
   return (
     <div className="farmer-dashboard">
 
@@ -52,6 +59,9 @@ const [recentResidues, setRecentResidues] = useState([
 
          <Link to="/farmer/profile">
   My Profile
+</Link>
+<Link to="/farmer/lands">
+  My Land Records
 </Link>
         </nav>
 
@@ -127,6 +137,43 @@ const [recentResidues, setRecentResidues] = useState([
             </div>
 
           </div>
+
+{/* Farmer Profile Summary */}
+
+<div className="farmer-profile-summary">
+  <div className="profile-summary-heading">
+    <h2>Farmer Profile Summary</h2>
+    <Link to="/farmer/profile">View Full Profile</Link>
+  </div>
+
+  <div className="profile-summary-details">
+    <div>
+      <span>Farmer Name</span>
+      <strong>{profileSummary.fullName}</strong>
+    </div>
+
+    <div>
+      <span>Village</span>
+      <strong>{profileSummary.village}</strong>
+    </div>
+
+    <div>
+      <span>District</span>
+      <strong>{profileSummary.district}</strong>
+    </div>
+
+    <div>
+      <span>Farm Size</span>
+      <strong>{profileSummary.farmSize}</strong>
+    </div>
+
+    <div>
+      <span>Primary Crop</span>
+      <strong>{profileSummary.primaryCrop}</strong>
+    </div>
+  </div>
+</div>
+
           {/* Recent Crop Residue */}
 
 <div className="recent-residue-section">
