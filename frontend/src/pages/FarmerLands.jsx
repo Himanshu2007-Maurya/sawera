@@ -2,6 +2,10 @@
 import { useState } from 'react'
 import './FarmerLands.css'
 
+import Button from '../components/Button'
+import LandRegistrationForm from '../components/LandRegistrationForm'
+import LandParcelDetails from '../components/LandParcelDetails'
+
 const demoLands = [
   {
     id: 1,
@@ -9,7 +13,9 @@ const demoLands = [
     village: 'Greater Noida',
     district: 'Gautam Buddha Nagar',
     area: 2.5,
+    areaUnit: 'Acres',
     crop: 'Wheat',
+    cropSeason: 'Rabi',
     ownership: 'Owner',
   },
   {
@@ -18,32 +24,69 @@ const demoLands = [
     village: 'Dadri',
     district: 'Gautam Buddha Nagar',
     area: 1.8,
+    areaUnit: 'Acres',
     crop: 'Rice',
+    cropSeason: 'Kharif',
     ownership: 'Owner',
   },
 ]
 
 function FarmerLands() {
-  const [lands] = useState(demoLands)
+  const [lands, setLands] = useState(demoLands)
+  const [showForm, setShowForm] = useState(false)
+  const [selectedLand, setSelectedLand] = useState(null)
+
+  const units = [...new Set(lands.map((land) => land.areaUnit || 'Acres'))]
+
+  const totalArea =
+    units.length === 1
+      ? lands.reduce((total, land) => total + Number(land.area), 0)
+      : null
+
+  function handleSaveLand(newLand) {
+    const landWithId = {
+      ...newLand,
+      id: Date.now(),
+    }
+
+    setLands((previous) => [...previous, landWithId])
+    setShowForm(false)
+    setSelectedLand(null)
+  }
+
+  function handleCancelForm() {
+    setShowForm(false)
+  }
 
   return (
     <div className="farmer-lands-page">
       <div className="lands-header">
         <div>
           <h1>My Land Records</h1>
-          <p>View your registered agricultural land details.</p>
+          <p>View and manage your registered agricultural land.</p>
         </div>
 
-        <span className="lands-count">
-          {lands.length} Land Parcels
-        </span>
+        <div className="lands-header-actions">
+          <span className="lands-count">
+            {lands.length} Land Parcels
+          </span>
+
+          <Button onClick={() => {
+            setSelectedLand(null)
+            setShowForm(true)
+          }}>
+            + Register New Land
+          </Button>
+        </div>
       </div>
 
       <div className="lands-summary">
         <div className="land-summary-card">
-          <span>Total Land</span>
+          <span>Total Registered Area</span>
           <h2>
-            {lands.reduce((total, land) => total + land.area, 0)} Acres
+            {totalArea !== null
+              ? `${Number(totalArea.toFixed(2))} ${units[0]}`
+              : 'Mixed Units'}
           </h2>
         </div>
 
@@ -52,6 +95,20 @@ function FarmerLands() {
           <h2>{lands.length}</h2>
         </div>
       </div>
+
+      {showForm && (
+        <LandRegistrationForm
+          onSave={handleSaveLand}
+          onCancel={handleCancelForm}
+        />
+      )}
+
+      {selectedLand && (
+        <LandParcelDetails
+          land={selectedLand}
+          onClose={() => setSelectedLand(null)}
+        />
+      )}
 
       <section className="lands-list-section">
         <h2>Registered Lands</h2>
@@ -79,13 +136,27 @@ function FarmerLands() {
                 <div className="land-details">
                   <div>
                     <span>Land Area</span>
-                    <strong>{land.area} Acres</strong>
+                    <strong>
+                      {land.area} {land.areaUnit || 'Acres'}
+                    </strong>
                   </div>
 
                   <div>
                     <span>Primary Crop</span>
                     <strong>{land.crop}</strong>
                   </div>
+                </div>
+
+                <div className="land-card-actions">
+                  <Button
+                    variant="secondary"
+                    onClick={() => {
+                      setShowForm(false)
+                      setSelectedLand(land)
+                    }}
+                  >
+                    View Details
+                  </Button>
                 </div>
               </article>
             ))}
@@ -94,8 +165,8 @@ function FarmerLands() {
       </section>
 
       <p className="demo-data-note">
-        Note: These are sample records for demonstration.
-        Actual land records will be loaded from the backend API.
+        Note: Land records are currently stored in frontend demo state.
+        They will be connected to the backend API after integration.
       </p>
     </div>
   )
