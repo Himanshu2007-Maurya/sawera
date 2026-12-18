@@ -4,13 +4,13 @@ import { useState } from 'react'
 import './Farmer.css'
 
 function Farmer() {
-  const [stats, setStats] = useState({
+  const [stats] = useState({
   cropResidue: 0,
   contractors: 0,
   requests: 0,
   environmentalImpact: 0,
 })
-const [recentResidues, setRecentResidues] = useState([
+const [recentResidues] = useState([
   {
     id: 1,
     crop: 'Wheat',

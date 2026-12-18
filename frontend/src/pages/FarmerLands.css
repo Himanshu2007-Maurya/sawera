@@ -198,3 +198,139 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Day 12 - Land Registration and Parcel Details */
+
+.lands-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.land-registration-form,
+.parcel-details {
+  background: #fff;
+  padding: 28px;
+  margin-bottom: 30px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.land-registration-form h2,
+.parcel-details h2 {
+  color: var(--color-primary);
+  margin-bottom: 8px;
+}
+
+.land-registration-form > p,
+.parcel-details-header p {
+  color: var(--color-muted);
+  margin-bottom: 22px;
+  font-size: 14px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.land-registration-form h3 {
+  color: var(--color-primary);
+  margin: 20px 0 12px;
+}
+
+.land-map-picker {
+  margin-bottom: 20px;
+}
+
+.map-instruction {
+  color: var(--color-muted);
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.land-map {
+  width: 100%;
+  height: 350px;
+  border-radius: 10px;
+  border: 1px solid var(--color-border);
+  z-index: 1;
+}
+
+.map-coordinates {
+  background: var(--color-light-green);
+  padding: 14px;
+  margin-top: 12px;
+  border-radius: 8px;
+  color: var(--color-primary);
+  font-size: 14px;
+}
+
+.form-actions,
+.land-card-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.parcel-details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.parcel-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.parcel-details-grid div {
+  background: var(--color-background);
+  padding: 15px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.parcel-details-grid span {
+  color: var(--color-muted);
+  font-size: 13px;
+}
+
+.parcel-details-grid strong {
+  color: var(--color-primary);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 700px) {
+  .lands-header-actions {
+    width: 100%;
+  }
+
+  .land-registration-form,
+  .parcel-details {
+    padding: 18px;
+  }
+
+  .form-row,
+  .parcel-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .land-map {
+    height: 280px;
+  }
+
+  .parcel-details-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
