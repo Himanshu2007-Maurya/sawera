@@ -37,3 +37,8 @@ env/
 # Python tools
 .pytest_cache/
 .mypy_cache/
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
